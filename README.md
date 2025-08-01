@@ -27,7 +27,6 @@ Before you begin, ensure you have the following installed:
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd beauty-parlour-management
 
 # Install dependencies
 npm install
